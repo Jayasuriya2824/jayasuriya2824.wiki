@@ -2,7 +2,7 @@
 * install git
 * create the github account
 * create the public repo
-*** open cmd and follow the below command**
+* *** open cmd and follow the below command**
 * git init
 * git add todolist.txt
 * git config --global user.email mahmoud@zalt.me
